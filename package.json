@@ -1,45 +1,42 @@
 {
   "name": "prime-graphics",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "private": true,
   "engines": {
-    "node": "24.x"
+    "node": ">=20.9.0"
   },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node scripts/indexnow.mjs",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint .",
+    "images:og": "node scripts/make-og-images.mjs"
   },
   "dependencies": {
-    "@radix-ui/react-dialog": "^1.0.5",
-    "@radix-ui/react-dropdown-menu": "^2.0.6",
-    "@radix-ui/react-hover-card": "^1.0.7",
-    "class-variance-authority": "^0.7.0",
-    "clsx": "^2.1.1",
-    "framer-motion": "^11.2.10",
-    "lucide-react": "^0.383.0",
-    "next": "14.2.3",
-    "nextjs-google-analytics": "^2.3.7",
-    "react": "^18",
-    "react-countup": "^6.5.3",
-    "react-dom": "^18",
-    "react-fast-marquee": "^1.6.4",
-    "react-intersection-observer": "^9.10.3",
-    "react-spring": "^9.7.3",
-    "sharp": "^0.33.4",
-    "swiper": "^11.1.4",
-    "tailwind-merge": "^2.3.0",
-    "tailwindcss-animate": "^1.0.7"
+    "@fontsource-variable/bricolage-grotesque": "5.3.0",
+    "@fontsource-variable/inter": "5.3.0",
+    "critters": "0.0.25",
+    "gray-matter": "^4.0.3",
+    "motion": "^12",
+    "next": "^16.5.1",
+    "next-mdx-remote": "^6.0.0",
+    "nodemailer": "^10.6.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "reading-time": "^1.5.0",
+    "remark-gfm": "^4.0.0",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
-    "eslint": "^8",
-    "eslint-config-next": "14.2.3",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
     "postcss": "^8",
-    "tailwindcss": "^3.4.1",
+    "tailwindcss": "^3.4.17",
     "typescript": "^5"
   }
 }
