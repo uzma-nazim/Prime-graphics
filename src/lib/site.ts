@@ -16,7 +16,7 @@ export const business = {
   /** One-sentence description. Keep it identical everywhere (site, social profiles, directories). */
   description:
     'Prime Graphics makes custom patches (embroidered, PVC, genuine leather, chenille and sublimation) for brands, teams, clubs and businesses in the UK, USA and worldwide, and provides embroidery digitizing, vector art conversion, graphic design, laser engraving designs and website design.',
-  email: 'primeservice903@gmail.com',
+  email: 'teamsupport@theprimegraphics.com',
   /** Where quote / contact form requests are delivered (can be overridden with QUOTE_TO_EMAIL). */
   formEmail: 'teamsupport@theprimegraphics.com',
   phone: '+44 7429 915781',

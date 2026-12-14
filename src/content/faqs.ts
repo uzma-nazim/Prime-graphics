@@ -33,7 +33,7 @@ export const faqGroups: { id: string; title: string; faqs: Faq[] }[] = [
     id: 'ordering',
     title: 'Ordering and price',
     faqs: [
-      { q: 'How do I order custom patches?', a: 'Send your logo, the patch type, size, quantity and backing through our quote form, by email to primeservice903@gmail.com or by phone. We reply with a free digital mockup and a quote. When you approve the mockup and pay, we produce your patches and ship them to you.' },
+      { q: 'How do I order custom patches?', a: 'Send your logo, the patch type, size, quantity and backing through our quote form, by email to teamsupport@theprimegraphics.com or by phone. We reply with a free digital mockup and a quote. When you approve the mockup and pay, we produce your patches and ship them to you.' },
       { q: 'What is the minimum order for custom patches?', a: 'The minimum quantity depends on the patch type, size and design, so it is different for embroidered, PVC, leather, chenille and sublimation patches. We confirm the exact minimum for your order in your free quote. Ask us about the quantity you need.' },
       { q: 'How much do custom patches cost?', a: 'The price of custom patches depends on the patch type, size, number of colours, backing and quantity. Larger orders cost less per patch. Send your design and details through our quote form and we reply with a free, clear quote and a digital mockup.' },
       { q: 'How long does it take to make custom patches?', a: 'Production time depends on the patch type, size and quantity, and we confirm the timeline in your quote before you order. Once you approve your mockup, we keep you updated until your patches ship. If you have a deadline, tell us when you ask for a quote.' },
@@ -62,7 +62,7 @@ export const faqGroups: { id: string; title: string; faqs: Faq[] }[] = [
       { q: 'Where is Prime Graphics based?', a: 'Prime Graphics is based at 5 Carlisle St, Soho, London W1D 3BJ, United Kingdom, and works with clients in the UK, USA and around the world. Most orders are handled online by email, phone or our quote form.' },
       { q: 'How can I pay?', a: 'We accept PayPal, and you can pay by debit or credit card through PayPal. Payment is requested after you approve your mockup and quote. PayPal keeps your card details private and works in most countries.' },
       { q: 'Which currencies do you accept?', a: 'Our digitizing and vector prices are listed in US dollars (USD). Patch quotes can be given in US dollars or British pounds (GBP). PayPal converts the amount for you if you pay in another currency.' },
-      { q: 'How do I contact Prime Graphics?', a: 'Email primeservice903@gmail.com, call +44 7429 915781, or use the quote form on our contact page. We reply as quickly as possible with answers, a free mockup and a quote.' },
+      { q: 'How do I contact Prime Graphics?', a: 'Email teamsupport@theprimegraphics.com, call +44 7429 915781, or use the quote form on our contact page. We reply as quickly as possible with answers, a free mockup and a quote.' },
     ],
   },
   {
