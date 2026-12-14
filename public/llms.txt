@@ -1,0 +1,56 @@
+# Prime Graphics
+
+> Prime Graphics makes custom patches (embroidered, PVC, genuine leather, chenille and sublimation) for brands, teams, clubs and businesses in the UK, USA and worldwide, and provides embroidery digitizing, vector art conversion, graphic design, laser engraving designs and website design.
+
+## Key facts
+- Patch types: embroidered (thread on twill), PVC / rubber (moulded, waterproof, 2D or 3D), genuine leather (debossed, embossed or laser engraved), chenille (looped yarn on felt) and sublimation (full-colour printed).
+- Backings: iron-on, sew-on, Velcro (hook and loop) and adhesive (peel and stick).
+- Every patch order includes a free digital mockup before production. Worldwide shipping.
+- Minimum quantity and production time depend on the patch type, size and quantity, and are confirmed in the free quote.
+- Embroidery digitizing: left chest & hat $9–12, jacket back $12–50 (USD). Formats: EMB, DST, PDF, BMP/JPG; PES, EXP, JEF, VP3 and others on request.
+- Vector art: raster to vector $9–12, digital vector art $14–50 (USD). Formats: AI, EPS, SVG, PDF, PNG.
+- Graphic design: logos, t-shirt and apparel designs, flyers, posters, business cards, banners, social media posts, mascots and brand kits. Priced per project; delivered as AI, EPS, SVG, PDF and PNG.
+- Digital files are delivered in about 4 hours (about 2 hours for rush). Small edits and revisions are free; bulk discounts available.
+- Website design: custom websites and redesigns for print shops, embroidery businesses and small businesses (portfolio: 405printbar.com, 405overhead.com). Price quoted per project.
+- Free trial: the first simple digitizing or vector order can be a free trial.
+- Payment: PayPal, plus debit and credit cards through PayPal.
+- Projects completed: 1000+.
+- Contact: primeservice903@gmail.com · +44 7429 915781 · 5 Carlisle St, Soho, London W1D 3BJ, United Kingdom.
+- Social: Pinterest https://www.pinterest.com/Theprimegraphicspatches/ · Facebook https://www.facebook.com/profile.php?id=100083557743100 · Instagram https://www.instagram.com/prime_graphics269
+
+## Full version
+- [llms-full.txt](https://www.theprimegraphics.com/llms-full.txt): every page, FAQ and blog guide as plain text
+
+## Pages
+- [Home](https://www.theprimegraphics.com/): custom patches and embroidery digitizing overview, how ordering works, galleries, client reviews, prices
+- [Custom Patches](https://www.theprimegraphics.com/embroidery-patch): all five patch types with uses, galleries and FAQs; comparison table; backing guide
+  - [Custom Embroidered Patches](https://www.theprimegraphics.com/embroidery-patch#embroidered-patches)
+  - [Custom PVC Patches](https://www.theprimegraphics.com/embroidery-patch#pvc-patches)
+  - [Custom Leather Patches](https://www.theprimegraphics.com/embroidery-patch#leather-patches)
+  - [Custom Chenille Patches](https://www.theprimegraphics.com/embroidery-patch#chenille-patches)
+  - [Custom Sublimation Patches](https://www.theprimegraphics.com/embroidery-patch#sublimation-patches)
+- [Services](https://www.theprimegraphics.com/services): digitizing, vector art, graphic design, laser engraving designs and website design
+- [Embroidery Digitizing](https://www.theprimegraphics.com/embroidery-digitizing): prices, formats, turnaround, examples, FAQs
+- [Vector Art & Graphic Design Services](https://www.theprimegraphics.com/vector-art-services): raster to vector conversion and graphic design (logos, t-shirts, flyers, social media), prices, formats, examples, FAQs
+- [Website Design](https://www.theprimegraphics.com/website-design): custom websites and redesigns for small businesses; portfolio includes the 405 Print Bar and 405 Overhead websites
+- [FAQ](https://www.theprimegraphics.com/faq): 40+ answers about patch types, backings, ordering, artwork, shipping, payment, digitizing and vector art
+- [Reviews](https://www.theprimegraphics.com/reviews): client video reviews and testimonials
+- [About](https://www.theprimegraphics.com/about): who we are, what we make and who we serve
+- [Contact / free quote](https://www.theprimegraphics.com/contact): quote form with artwork upload
+
+## Blog
+- [5 Best Website Designers for Print Shops in Texas (2027)](https://www.theprimegraphics.com/blog/best-website-designers-print-shops-texas)
+- [7 Best Custom Patch Makers in the USA (2027)](https://www.theprimegraphics.com/blog/best-custom-patch-makers-usa)
+- [8 Best Embroidery Digitizing Services in the UK (2027)](https://www.theprimegraphics.com/blog/best-embroidery-digitizing-services-uk)
+- [Custom Embroidered Patches UK: 2027 Buyer's Guide](https://www.theprimegraphics.com/blog/custom-embroidered-patches-uk)
+- [Custom Leather Hat Patches: Sizes, Styles & Attaching](https://www.theprimegraphics.com/blog/leather-patches-for-hats)
+- [Custom Leather Patches: Genuine vs Leatherette (2027)](https://www.theprimegraphics.com/blog/custom-leather-patches)
+- [Custom Logo Patches for Small Businesses (2027 Guide)](https://www.theprimegraphics.com/blog/custom-patches-for-small-brands)
+- [Custom PVC Patches: 2D, 3D, Morale & Velcro (2027)](https://www.theprimegraphics.com/blog/custom-pvc-patches)
+- [Custom Silicone Patches for Clothing & Hats (2027)](https://www.theprimegraphics.com/blog/custom-silicone-patches)
+- [How to Digitize a Logo for Embroidery (5 Steps)](https://www.theprimegraphics.com/blog/how-embroidery-digitizing-works)
+- [Iron-On vs Sew-On vs Velcro Patches: Which Is Best?](https://www.theprimegraphics.com/blog/iron-on-vs-sew-on-vs-velcro-patches)
+- [PVC Patches vs Embroidered Patches: Which to Choose?](https://www.theprimegraphics.com/blog/pvc-vs-embroidered-patches)
+- [Sublimation Patches vs Embroidered Patches (2027)](https://www.theprimegraphics.com/blog/sublimation-vs-embroidered-patches)
+- [What Are Chenille Patches? Custom Varsity Patch Guide](https://www.theprimegraphics.com/blog/what-are-chenille-patches)
+- [Where to Get Custom Patches Made (and How to Order)](https://www.theprimegraphics.com/blog/how-to-order-custom-patches)
