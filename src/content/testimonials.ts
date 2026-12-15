@@ -55,7 +55,7 @@ export const reviewVideos: ReviewVideo[] = [
   {
     id: 'client-3',
     name: 'Ro Craig',
-    src: '/assets/review/client-review-3.mp4',
+    src: '/assets/review/r4.mp4',
     poster: '/assets/review/posters/client-review-3-poster.jpg',
     quote: '',
     title: 'Client video review',
@@ -67,7 +67,7 @@ export const reviewVideos: ReviewVideo[] = [
   {
     id: 'client-4',
     name: 'Ro Craig',
-    src: '/assets/review/client-review-4.mp4',
+    src: '/assets/review/r5.mp4',
     poster: '/assets/review/posters/client-review-4-poster.jpg',
     quote: '',
     title: 'Client video review',
